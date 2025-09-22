@@ -128,7 +128,7 @@ route:
 receivers:
   - name: pagerduty
     pagerduty_configs:
-      - routing_key: "50d89a73e5e4490cc00564f8767e9a71"
+      - routing_key: "742e8e0249534c02c0c56bd03eaabafc"
         severity: "critical"
 EOF
 
@@ -214,4 +214,5 @@ sudo apt update && sudo apt upgrade -y
 echo "=============================="
 echo " Installation Completed ✅"
 echo "=============================="
+
 
